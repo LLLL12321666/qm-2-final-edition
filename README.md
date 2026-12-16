@@ -1,6 +1,6 @@
 ﻿# BASC0005 Workshop Notebooks
 
-My completed workshop notebooks for BASC0005 Quantitative Methods 2.
+My workshop notebooks for BASC0005 Quantitative Methods 2 (W01–W09).
 
 - W01 - [Python Recap](W01_Python_Recap.ipynb)
 - W02 - [Pandas](W02_Pandas.ipynb)
@@ -11,4 +11,5 @@ My completed workshop notebooks for BASC0005 Quantitative Methods 2.
 - W07 - [Linear Regression](W07_Linear_Regression.ipynb)
 - W08 - [Causal Inference](W08_Causal_Inference.ipynb)
 - W09 - [Embeddings](W09_Embeddings.ipynb)
-- W10 - [Supervised Learning](W09_Supervised_Learning.ipynb) and [Clustering](W10_Clustering.ipynb)
+
+I worked on the weekly notebooks locally throughout the term and uploaded them to GitHub together at the end of the term.
